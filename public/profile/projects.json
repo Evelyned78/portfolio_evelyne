@@ -1,0 +1,46 @@
+{
+    "projects" : [
+        {
+            "image" : "images/projects/portfolio-posterr.png",
+            "title": "Portfolio",
+            "bodyText": "- Portfolio de Développeuse front-end réalisé avec React\n -  Personnalisable et dynamique, modifiez facilement les images et les données. ",
+            "links": [
+                {
+                    "text": "GitHub",
+                    "href": ""
+                },
+                {
+                    "text": "Live",
+                    "href": ""
+                }
+            ],
+            "tags" : [
+                "React",
+                "Portfolio",
+                "JavaScript"
+            ]
+        },
+        {
+            "image" : "images/projects/site-e.png",
+            "title": "Page d'accueil d'un site e-commerce de Rhibelya",
+            "bodyText": "- Rhibelya est une marque de cosmétique à base d'hibiscus.  Site vitrine d'une marque de cosmétiques à l'hibiscus\n - Charte graphique et maquette réalisées sur Figma.\n - Intégration en HTML et CSS, avec une navigation e-commerce.\n - Design responsive, adapté aux ordinateurs, tablettes et mobiles.",
+            "links": [
+                {
+                    "text": "GitHub",
+                    "href": "https://github."
+                },
+                {
+                    "text": "Live",
+                    "href": ""
+                }
+            ],
+            "tags" : [
+                "Html",
+                "Css",
+                "JavaScript",
+                "Figma"
+                
+            ]
+        }
+    ]
+}

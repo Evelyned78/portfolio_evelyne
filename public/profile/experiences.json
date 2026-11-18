@@ -1,0 +1,54 @@
+{
+    "experiences": [
+        {
+            "title": "Agent web",
+            "subtitle": "L'îlot Pantin",
+            
+            "workDescription": [
+                "Création de cahiers des charges",
+                "Création de maquettes sur figma",
+                "Création de sites internet",
+                "Collaboration et gestion de planning"
+            ],
+            "dateText": "01/2026 – Présent"
+        },
+
+        {
+            "title": "Secrétaire polyvalente ",
+            "subtitle": "Aftcom Ivry sur Seine",
+            
+            "workDescription": [
+                "Réalisation et suivi d'activité administrative"  
+            ],
+            "dateText": "2018/2020"
+        },
+       
+
+        {
+            "title": "Assistante administrative",
+            "subtitle": "La Française des Langues Bagnolet",
+            
+            "workDescription": [
+                "Assurer la gestion administrative et l’organisation d’événements"
+                
+            ],
+            "dateText": "2017/2018"
+        },
+
+        {
+            "title": "Assistante administrative",
+            "subtitle": "Ecole primaire et Maternelle Henri Barbusse Bagnolet",
+            
+            "workDescription": [
+                "Gestion de l'accueil et du courrier"
+                
+            ],
+            "dateText": "2014/2016"
+        }
+       
+
+
+       
+        
+    ]
+}

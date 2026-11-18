@@ -1,0 +1,17 @@
+{
+    "social": [
+        {
+            "network" : "linkedin",
+            "href": ""
+        },
+        {
+            "network" : "github",
+            "href": ""
+        },
+        
+        {
+            "network" : "email",
+            "href": "evelyne.drame@gmail.com"
+        }
+    ]
+}

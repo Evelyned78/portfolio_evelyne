@@ -1,0 +1,28 @@
+{
+    "education":[
+        {
+            "title": "Janvier 2026 à aujourd'hui - ",
+            "cardTitle": "Developpeuse web et web mobile ",
+            "cardSubtitle":"Etap'web"
+    
+        },
+        {
+            "title": "Janvier à juillet 2026",
+            "cardTitle": "Certification Developpeuse web front-end obtenue" ,
+            "cardSubtitle":"Etap'web"
+            
+        },
+        {
+            "title": "Juillet à aujourdhui 2026",
+            "cardTitle": "Certification Developpeuse web back-end en cours" ,
+            "cardSubtitle":"Etap'web"
+            
+        },
+        {
+            "title": "avril 2021 à janvier 2022",
+            "cardTitle": "Graduate Chargé de marketing digital" ,
+            "cardSubtitle":"Studi"
+            
+        }
+    ]
+}
