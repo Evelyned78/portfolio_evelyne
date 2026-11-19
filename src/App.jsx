@@ -11,8 +11,8 @@ import { education, experiences } from './data/profile.js'
 export const SECTIONS = [
   { id: 'accueil', label: 'Accueil' },
   { id: 'qui-suis-je', label: 'Qui suis-je ?' },
-  { id: 'competences', label: 'Compétences' },
   { id: 'formation', label: 'Formation' },
+  { id: 'competences', label: 'Compétences' },
   { id: 'experiences', label: 'Expériences' },
   { id: 'projets', label: 'Projets' },
   { id: 'contact', label: 'Contact' },

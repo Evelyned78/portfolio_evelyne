@@ -79,6 +79,11 @@ export const education = [
     status: 'Obtenue',
   },
   {
+    period: '2021 – 2022',
+    title: 'Graduate: Chargé de marketing digital',
+    school: 'Lycée Liberté',
+  },
+  {
     period: '2005 – 2007',
     title: 'Bac pro Secrétariat',
     school: 'Lycée Liberté',
@@ -142,13 +147,7 @@ export const projects = [
     demo: '',
     code: '',
   },
-  {
-    title: "Sites de L'îlot",
-    description: 'Du cahier des charges à la mise en ligne : maquettes Figma puis intégration front-end responsive.',
-    tags: ['Figma', 'HTML', 'CSS', 'JavaScript'],
-    demo: '',
-    code: '',
-  },
+ 
 ]
 
 export const interests = ['Randonnée', 'Cuisine']
