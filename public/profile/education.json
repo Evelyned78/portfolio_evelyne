@@ -1,28 +1,40 @@
 {
     "education":[
         {
-            "title": "Janvier 2026 à aujourd'hui - ",
-            "cardTitle": "Developpeuse web et web mobile ",
-            "cardSubtitle":"Etap'web"
-    
+            "title": "Depuis janvier 2026 ",
+            "cardTitle": "Certification Back-End : Développeur web en cours",
+            "cardSubtitle":"L'îlot - Pantin",
+            "cardDetailedText": "",
+            "icon" : {
+                "src": ""
+            }
         },
         {
-            "title": "Janvier à juillet 2026",
-            "cardTitle": "Certification Developpeuse web front-end obtenue" ,
-            "cardSubtitle":"Etap'web"
-            
+            "title": "De janvier 20206 à juillet 2026",
+            "cardTitle": "Certification Front-End : Développeur web obtenue",
+            "cardSubtitle":"L'îlot - Pantin",
+            "cardDetailedText": "",
+            "icon" : {
+                "src": ""
+            }
         },
         {
-            "title": "Juillet à aujourdhui 2026",
-            "cardTitle": "Certification Developpeuse web back-end en cours" ,
-            "cardSubtitle":"Etap'web"
-            
-        },
-        {
-            "title": "avril 2021 à janvier 2022",
-            "cardTitle": "Graduate Chargé de marketing digital" ,
-            "cardSubtitle":"Studi"
-            
-        }
+            "title": "De mars 2021 à mai 2022",
+            "cardTitle": "Graduate: Chargé du marketing digital",
+            "cardSubtitle":"Study - Paris",
+            "cardDetailedText": "",
+            "icon" : {
+                "src": ""
+            }
+        },    
+{
+            "title": "De septembre  2005 à juin 2007",
+            "cardTitle": "Baccalauréat Secrétariat",
+            "cardSubtitle":"Study - Paris",
+            "cardDetailedText": "",
+            "icon" : {
+                "src": ""
+            }
+        }    
     ]
 }

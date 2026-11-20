@@ -2,27 +2,27 @@
     "sections": [
         {
             "component": "About",
-            "path": "qui suis-je?",
-            "headerTitle": "Qui suis-je?"
+            "path": "/about",
+            "headerTitle": "A propos"
         },
         {
             "component": "Skills",
-            "path": "/compétences",
+            "path": "/skills",
             "headerTitle": "Compétences"
         },
         {
             "component": "Education",
-            "path": "/formation",
+            "path": "/education",
             "headerTitle": "Formation"
         },
         {
             "component": "Experience",
-            "path": "/expériences",
-            "headerTitle": "Expériences"
+            "path": "/experience",
+            "headerTitle": "Expérience"
         },
         {
             "component": "Projects",
-            "path": "/projets",
+            "path": "/projects",
             "headerTitle": "Projets"
         }
     ]

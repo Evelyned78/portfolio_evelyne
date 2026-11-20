@@ -2,53 +2,56 @@
     "experiences": [
         {
             "title": "Agent web",
-            "subtitle": "L'îlot Pantin",
-            
+            "subtitle": "L'îlot - Pantin",
+            "workType": "",
             "workDescription": [
-                "Création de cahiers des charges",
-                "Création de maquettes sur figma",
-                "Création de sites internet",
-                "Collaboration et gestion de planning"
-            ],
-            "dateText": "01/2026 – Présent"
-        },
+                "Intégration de pages web en respectant les maquettes figma.",
+                "Réalisation d’interfaces réactives (responsive design) .",
+                "Création de sites internet: partie front-end (langages: html, css et javascript).",
+                "Collaboration en équipe ."
 
-        {
-            "title": "Secrétaire polyvalente ",
-            "subtitle": "Aftcom Ivry sur Seine",
-            
-            "workDescription": [
-                "Réalisation et suivi d'activité administrative"  
-            ],
-            "dateText": "2018/2020"
-        },
-       
 
+            ],
+            "dateText": "01/202026 – Présent"
+        },
         {
-            "title": "Assistante administrative",
-            "subtitle": "La Française des Langues Bagnolet",
-            
+            "title": "Secrétaire polyvalente",
+            "subtitle": "AFTCOM - Ivry-sur-Seine",
+            "workType": "",
             "workDescription": [
-                "Assurer la gestion administrative et l’organisation d’événements"
+                "Réalisation et suivi d’activité.",
+                "Création et suivis des devis sur logiciel interne."
+
                 
             ],
-            "dateText": "2017/2018"
+            "dateText": "10/2018 – 08/2020"
         },
-
         {
             "title": "Assistante administrative",
-            "subtitle": "Ecole primaire et Maternelle Henri Barbusse Bagnolet",
-            
+            "subtitle": "La Française des Langues - Bagnolet",
+            "workType": "",
             "workDescription": [
-                "Gestion de l'accueil et du courrier"
+                "Gestion administrative et d'événements."
                 
             ],
-            "dateText": "2014/2016"
+            "dateText": "10/2017 – 06/2018"
+        },
+        {
+            "title": "Assistante administrative",
+            "subtitle": "Ecole Henri Barbusse - Bagnolet",
+            "workType": "",
+            "workDescription": [
+                "Suivi des inscriptions et radiation des élèves",
+                "Mise à jour de la base de données et des listes de classes",
+                "Rédaction de notes d'informations et de comptes rendus de réunions",
+                "Organisation des sorties scolaires."
+                
+            ],
+            "dateText": "03/2014 – 03/2016"
         }
-       
 
 
-       
-        
+
+
     ]
 }

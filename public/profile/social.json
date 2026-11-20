@@ -2,16 +2,19 @@
     "social": [
         {
             "network" : "linkedin",
-            "href": ""
+            "href": "https://linkedin.com/"
         },
         {
             "network" : "github",
-            "href": ""
+            "href": "https://github.com/mayankagarwal09"
         },
-        
+        {
+            "network" : "leetcode",
+            "href": "https://leetcode.com/"
+        },
         {
             "network" : "email",
-            "href": "evelyne.drame@gmail.com"
+            "href": "mailto:test@test.com"
         }
     ]
 }

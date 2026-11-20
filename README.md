@@ -131,7 +131,7 @@ It has 2 keys, *logo* and *sections*.
             "href": "/"
         },
         {
-            "title": "About",
+            "title": "A propos",
             "href": "/about"
         },
         {
@@ -177,9 +177,9 @@ It has 2 keys, *logo* and *sections*.
 {
     "sections": [
         {
-            "component": "About",
-            "path": "/about",
-            "headerTitle": "About"
+            "component": "A propos",
+            "path": "/a propos",
+            "headerTitle": "A Propos"
         },
         {
             "component": "Skills",

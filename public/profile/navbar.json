@@ -4,32 +4,30 @@
         "height" : 45,
         "width" : 50
     },
-
     "sections": [
         {
             "title": "Accueil",
             "href": "/"
         },
         {
-            "title": "Qui suis-je?",
-            "href": "/qui suis-je?"
-        },
-        {
-            "title": "Formation",
-            "href": "/formation"
-        },
-        
-        {
-            "title": "Expériences",
-            "href": "/expériences"
+            "title": "À propos",
+            "href": "/about"
         },
         {
             "title": "Compétences",
-            "href": "/compétences"
+            "href": "/skills"
+        },
+        {
+            "title": "Formation",
+            "href": "/education"
+        },
+        {
+            "title": "Expérience",
+            "href": "/experience"
         },
         {
             "title": "Projets",
-            "href": "/projets"
+            "href": "/projects"
         },
         {
             "title": "Resume",
