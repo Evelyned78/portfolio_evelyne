@@ -177,9 +177,9 @@ It has 2 keys, *logo* and *sections*.
 {
     "sections": [
         {
-            "component": "A propos",
-            "path": "/a propos",
-            "headerTitle": "A Propos"
+            "component": "Mon Parcous",
+            "path": "/mon parcours",
+            "headerTitle": Mon parcours"
         },
         {
             "component": "Skills",

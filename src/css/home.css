@@ -10,9 +10,15 @@
   justify-content: center;
   min-height: calc(100vh - 9vh);
 }
+ 
+
 
 .hero .bento {
+  display: grid;
   align-items: stretch;
+  gap: var(--space-6);
+  grid-template-columns: 2fr 1fr;
+
 }
 
 /* Intro tile -------------------------------------------------------------- */
@@ -23,7 +29,8 @@
   align-items: flex-start;
   text-align: left;
   gap: var(--space-4);
-  min-height: 320px;
+  min-height: 220px;
+  
 }
 
 .hero-intro::after {
@@ -114,11 +121,19 @@
   opacity: 0.9;
 }
 
-/* Social tile ------------------------------------------------------------- */
 .hero-social {
   display: flex;
   flex-direction: column;
   gap: var(--space-4);
-  align-items: flex-start;
+  align-items: center;
   justify-content: center;
+  gap:1rem;
+}
+social-title {
+  margin: 0;
+  font-size: 0.85rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: #3d3b78;
 }

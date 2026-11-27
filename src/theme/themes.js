@@ -4,7 +4,7 @@
 
 export const lightTheme = {
   background: '#f4f4f6',
-  color: '#18181b',
+  color: '#4f46e5',
   textMuted: '#52525b',
   accentColor: '#4f46e5',
   accentColor2: '#7c3aed',
@@ -30,7 +30,7 @@ export const lightTheme = {
   },
   bsPrimaryVariant: 'light',
   bsSecondaryVariant: 'dark',
-  socialIconBgColor: '#18181b',
+  socialIconBgColor: '#7c3aed',
 };
 
 export const darkTheme = {
@@ -38,7 +38,7 @@ export const darkTheme = {
   color: '#f4f4f5',
   textMuted: '#a1a1aa',
   accentColor: '#818cf8',
-  accentColor2: '#c084fc',
+  accentColor2: '#09090b',
   accentSoft: 'rgba(129, 140, 248, 0.14)',
   glow1: 'rgba(99, 102, 241, 0.18)',
   glow2: 'rgba(168, 85, 247, 0.12)',

@@ -2,9 +2,10 @@
 .App {
   text-align: center;
   display: flex;
-  flex-direction: row;
+  flex-direction:row;
   min-height: 100vh;
   width: 100%;
+  
 }
 
 /* ---- Layout shell -------------------------------------------------------- */
@@ -13,12 +14,14 @@
   width: 100%;
   padding-top: 9vh;
   min-height: 100vh;
+
 }
 
 .main {
   display: flex;
   flex-direction: column;
   min-height: 82vh;
+  
 }
 
 .home-fade-container {
@@ -41,10 +44,11 @@
 /* ---- Bento + tile primitives -------------------------------------------- */
 .bento {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: 1fr;
   grid-auto-rows: minmax(0, auto);
   gap: var(--space-4);
   width: 100%;
+  
 }
 
 /* Grid children fill their column span (some engines don't apply the default

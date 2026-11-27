@@ -40,7 +40,6 @@ function Home() {
             )}
             <h1 className="hero-name">{data?.name}</h1>
             <div className="hero-roles">
-              <span>I&apos;m&nbsp;</span>
               <Typewriter
                 options={{
                   loop: true,
@@ -52,10 +51,10 @@ function Home() {
             {data?.tagline && <p className="hero-tagline">{data.tagline}</p>}
             <div className="hero-cta">
               <Link className="btn-pill btn-accent" to="/projects">
-               Test Projects
+               Mes Projets
               </Link>
               <Link className="btn-pill btn-ghost" to="/about">
-                About me
+                Mon parcours
               </Link>
             </div>
           </div>
@@ -65,8 +64,9 @@ function Home() {
             <span className="monogram-label">{data?.name}</span>
           </div>
 
+
           <div className="tile hero-social span-2">
-            <span className="tile-label">Find me</span>
+            <p className="tsocial-tile">Où me trouver</p>
             <Social />
           </div>
         </div>
