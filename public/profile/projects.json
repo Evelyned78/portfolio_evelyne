@@ -1,7 +1,7 @@
 {
     "projects" : [
         {
-            "image" : "images/projects/porfolio-posterr.png",
+            "image" : "images/projects/posterportfolio.png",
             "title": "Portfolio",
             "bodyText": "- Portfolio réalisé avec React: personnalisable et dynamique, thème clair/sombre et design responsive.\n",
             "links": [
@@ -24,7 +24,7 @@
         {
             "image" :"images/projects/rhibelya.png",
             "title": "Rhibelya",
-            "bodyText": "- Site vitrine d'une marque de cosmétique à l'hibiscus:charte graphique et maquettes sur figma avec une navigation et un design responsive.\n",
+            "bodyText": "- Site vitrine d'une marque de cosmétique à l'hibiscus: charte graphique et maquettes sur figma avec une navigation et un design responsive.\n",
             "links": [
                 {
                     "text": "GitHub",
