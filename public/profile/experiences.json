@@ -6,13 +6,13 @@
             "workType": "",
             "workDescription": [
                 "Intégration de pages web en respectant les maquettes figma.",
-                "Réalisation d’interfaces réactives (responsive design) .",
-                "Création de sites internet: partie front-end (langages: html, css et javascript).",
+                "Réalisation d’interfaces réactives(responsive design) .",
+                "Création de sites internet: partie front-end (langages: HTML, CSS et JavaScript).",
                 "Collaboration en équipe ."
 
 
             ],
-            "dateText": "01/202026 – Présent"
+            "dateText": "01/2026 – Présent"
         },
         {
             "title": "Secrétaire polyvalente",
@@ -20,7 +20,7 @@
             "workType": "",
             "workDescription": [
                 "Réalisation et suivi d’activité.",
-                "Création et suivis des devis sur logiciel interne."
+                "Création et suivi des devis sur logiciel interne."
 
                 
             ],
@@ -48,9 +48,25 @@
                 
             ],
             "dateText": "03/2014 – 03/2016"
+        },
+
+
+        {
+            "title": "Engagement associatif et actions humanitaires",
+            "subtitle": "Banlieues Du Monde - Paris",
+            "workType": "",
+            "workDescription": [
+                "Organisation d'événements culturels",
+                "Organisation et participation à des chantiers de solidarité en Afrique (Sénégal, Guinée et Mauritanie):",
+                "Construction d'écoles", 
+                "Acheminement et distribution de matériel médical auprès de structures médicales",
+                "Aménagement d'une bibliothèque",
+                "Animation d'actions de sensibilisation (santé, hygiène) auprès de la population."
+              
+                
+            ],
+            "dateText": "05/2005 – 09/2010"
         }
-
-
 
 
     ]

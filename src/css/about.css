@@ -1,11 +1,13 @@
 /* About as a bento: a wide bio tile beside a full-bleed portrait tile. */
 
 .about-bio-tile {
-  text-align: left;
+  text-align: center;
   display: flex;
   flex-direction: column;
   justify-content: center;
   gap: var(--space-4);
+  align-items: center;
+ 
 }
 
 .about-bio-tile p {
@@ -17,7 +19,7 @@
 
 .about-bio-tile a {
   color: var(--accent);
-  font-weight: 600;
+  font-weight: 800;
 }
 
 .about-image-tile {

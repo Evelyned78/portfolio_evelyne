@@ -88,7 +88,7 @@ const NavBar = () => {
                   rel="noopener noreferrer"
                   onClick={() => setExpanded(false)}
                   className="navbar__link"
-                  theme={theme}
+                  theme={theme}œ    
                 >
                   {section.title}
                 </ExternalNavLink>

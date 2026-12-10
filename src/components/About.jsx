@@ -26,15 +26,10 @@ function About(props) {
       <div className="section-content-container">
         {data ? (
           <Fade triggerOnce>
-            <div className="bento">
-              <div className="tile about-bio-tile span-4 rspan-2">
+            <div className="bento flex justify-center ">  
+              <div className="tile about-bio-tile span-4  w-full max-w-xl mx-auto "> 
                 <ReactMarkdown>{data.about}</ReactMarkdown>
               </div>
-              {data?.imageSource && (
-                <div className="tile about-image-tile span-2 rspan-2">
-                  <img src={data.imageSource} alt="profile" />
-                </div>
-              )}
             </div>
           </Fade>
         ) : <FallbackSpinner />}
