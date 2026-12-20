@@ -2,7 +2,7 @@
     "intro": "Voici quelques-uns des principaux langages, technologies, outils et plateformes avec lesquels j'ai travaillé :",
     "skills": [{
      
-            "title": "Languages & Databases",
+            "title": "Langages",
             "items" : [
                 
                 {
@@ -24,7 +24,7 @@
                 
         ]},
         {
-            "title": "Frameworks & Technologies",
+            "title": "Frameworks & technologies",
             "items" : [
              
                 {
@@ -38,7 +38,7 @@
             ]
         },
         {
-            "title" : "Tools & Platforms",
+            "title" : "Outils & plateformes",
             "items": [
                
                 {
