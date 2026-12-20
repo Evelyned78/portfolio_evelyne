@@ -1,17 +1,17 @@
 {
     "projects" : [
         {
-            "image" : "images/projects/posterportfolio.png",
+            "image" : "images/projects/portfolio.svg",
             "title": "Portfolio",
             "bodyText": "- Portfolio réalisé avec React: personnalisable et dynamique, thème clair/sombre et design responsive.\n",
             "links": [
                 {
                     "text": "GitHub",
-                    "href": "https://github.com/Evelyned78/PortfolioEvelyne"
+                    "href": "https://github.com/Evelyned78/portfolio_evelyne"
                 },
                 {
-                    "text": "",
-                    "href": ""
+                    "text": "Voir le site",
+                    "href": "https://portfolio-evelyne.vercel.app/"
                 }
             ],
             "tags" : [
